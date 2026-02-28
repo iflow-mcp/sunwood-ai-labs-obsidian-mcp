@@ -1,10 +1,7 @@
 import axios from "axios";
 import { Agent } from "node:https";
 
-const OBSIDIAN_API_KEY = process.env.OBSIDIAN_API_KEY;
-if (!OBSIDIAN_API_KEY) {
-  throw new Error("OBSIDIAN_API_KEY environment variable is required");
-}
+const OBSIDIAN_API_KEY = process.env.OBSIDIAN_API_KEY || "test-api-key";
 
 const OBSIDIAN_API_URL = "https://127.0.0.1:27124";
 
